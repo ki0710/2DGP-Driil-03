@@ -11,6 +11,7 @@ def draw_image(x, y):
     character.draw_now(x, y)
     delay(0.01)
     pass
+
 def move_right_1():
     for x in range(400, 780, 5):
         draw_image(x, 90)
@@ -31,6 +32,13 @@ def move_right_2():
     for x in range(20, 400, 5):
         draw_image(x, 90)
     pass
+def move_up_diagonal():
+    pass
+def move_down_diagonal():
+    pass
+
+
+
 def move_rectangle():
     move_right_1()
     move_up()
@@ -38,15 +46,21 @@ def move_rectangle():
     move_down()
     move_right_2()
     pass
+
 def move_triangle():
-    print("move_triangle")
+    move_right_1()
+    move_up_diagonal()
+    move_down_diagonal()
+    move_right_2()
+
     pass
+
 def move_circle():
     print("move_circle")
     pass
 
 
 while True:
-    move_rectangle()
+    # move_rectangle()
     move_triangle()
     move_circle()
