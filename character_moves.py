@@ -33,11 +33,15 @@ def move_right_2():
         draw_image(x, 90)
     pass
 def move_up_diagonal():
+    for x in range(780, 400, -5):
+        y = 90 + (550 - 90) * (780 - x) / (780 - 400)
+        draw_image(x, y)
     pass
 def move_down_diagonal():
+    for x in range(400, 20, -5):
+        y = 550 - (550 - 90) * (400 - x) / (400 - 20)
+        draw_image(x, y)
     pass
-
-
 
 def move_rectangle():
     move_right_1()
