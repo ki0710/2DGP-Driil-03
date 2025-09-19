@@ -5,22 +5,31 @@ open_canvas()
 grass = load_image('grass.png')
 character = load_image('character.png')
 
-x = 400
-y = 90
-
-def draw_character():
+def draw_image(x, y):
+    clear_canvas_now()
     grass.draw_now(400, 30)
     character.draw_now(x, y)
+    delay(0.01)
     pass
 def move_right_1():
+    for x in range(400, 780, 5):
+        draw_image(x, 90)
     pass
 def move_up():
+    for y in range(90, 550, 5):
+        draw_image(780, y)
     pass
 def move_back():
+    for x in range(780, 20, -5):
+        draw_image(x, 550)
     pass
 def move_down():
+    for y in range(550, 90, -5):
+        draw_image(20, y)
     pass
 def move_right_2():
+    for x in range(20, 400, 5):
+        draw_image(x, 90)
     pass
 def move_rectangle():
     move_right_1()
@@ -41,7 +50,3 @@ while True:
     move_rectangle()
     move_triangle()
     move_circle()
-
-    draw_character()
-
-close_canvas()
