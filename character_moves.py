@@ -57,7 +57,6 @@ def move_triangle():
     move_up_diagonal()
     move_down_diagonal()
     move_right_2()
-
     pass
 
 def move_circle():
@@ -68,6 +67,8 @@ def move_circle():
     pass
 
 while True:
-    # move_rectangle()
-    # move_triangle()
+    move_rectangle()
+    move_triangle()
     move_circle()
+
+close_canvas()
